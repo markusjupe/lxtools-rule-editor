@@ -36,12 +36,12 @@ Upload the RPM to `/var/config/rest/downloads/` on the BIG-IP and install it:
 ```sh
 curl -sk -u <user> -H "Content-Type: application/json" -X POST \
   https://<bigip>/mgmt/shared/iapp/package-management-tasks \
-  -d '{"operation":"INSTALL","packageFilePath":"/var/config/rest/downloads/lxtools-rule-editor-1.1.0-1.noarch.rpm"}'
+  -d '{"operation":"INSTALL","packageFilePath":"/var/config/rest/downloads/lxtools-rule-editor-1.0.0-1.noarch.rpm"}'
 ```
 
 Open **LXTools Rule Editor** in Applications LX.
 
-To uninstall, remove the Applications LX entry, then uninstall the package `lxtools-rule-editor-1.1.0-1.noarch`.
+To uninstall, remove the Applications LX entry, then uninstall the package `lxtools-rule-editor-1.0.0-1.noarch`.
 
 ## Notes
 

@@ -1,7 +1,7 @@
 name: Release
 
 # Builds the iApps LX RPM and publishes it as a GitHub release.
-# Push a tag such as v1.1.0 to create the release. Run it by hand to build only.
+# Push a tag such as v1.0.0 to create the release. Run it by hand to build only.
 on:
   push:
     tags:

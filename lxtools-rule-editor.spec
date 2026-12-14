@@ -1,6 +1,6 @@
 Summary: LXTools Rule Editor - Editor for F5 iRules - iApps LX package (editor UI + iControl LX worker)
 Name: lxtools-rule-editor
-Version: 1.1.0
+Version: 1.0.0
 Release: 1
 BuildArch: noarch
 Group: Development/Tools
