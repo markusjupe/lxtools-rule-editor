@@ -8,6 +8,7 @@ License: MIT
 Packager: Markus Jupe
 
 %define IAPP_INSTALL_DIR /var/config/rest/iapps/%{name}
+%define _binary_payload w9.xzdio
 %define __os_install_post %{nil}
 
 %description
