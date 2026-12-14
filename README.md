@@ -39,8 +39,6 @@ curl -sk -u <user> -H "Content-Type: application/json" -X POST \
 
 Open **LXTools Rule Editor** in Applications LX.
 
-Upgrading from the earlier `irule-editor-ng-workbench-lx` package: it has a different name and folder, so first remove its Applications LX entry and uninstall it. Then install this package.
-
 To uninstall, remove the Applications LX entry, then uninstall the package `lxtools-rule-editor-1.1.0-1.noarch`.
 
 ## Notes
@@ -48,7 +46,12 @@ To uninstall, remove the Applications LX entry, then uninstall the package `lxto
 - The editor changes an iRule on the BIG-IP only through **To F5**, after you confirm.
 - The AI assistant request goes from your browser to the endpoint you set. The editor is served over HTTPS from the BIG-IP, so browsers block plain `http://` endpoints. Use an HTTPS endpoint, or run a local copy of `index.html`.
 - Nothing in the editor compiles or runs an iRule.
-- Build from source: `./build.sh` on Linux (needs `rpmbuild`).
+- Build from source: `./build.sh` on Linux (needs `rpmbuild`). The release workflow in `.github/workflows/release.yml` builds the RPM the same way.
+
+## Contributing and security
+
+- Bug reports and pull requests: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Security problems: see [SECURITY.md](SECURITY.md). Do not report them in a public issue.
 
 ## License
 

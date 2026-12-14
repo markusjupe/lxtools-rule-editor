@@ -1,0 +1,36 @@
+name: Release
+
+# Builds the iApps LX RPM and publishes it as a GitHub release.
+# Push a tag such as v1.1.0 to create the release. Run it by hand to build only.
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install rpm build tools
+        run: sudo apt-get update && sudo apt-get install -y rpm
+
+      - name: Build RPM and checksums
+        run: ./build.sh
+
+      - name: Show artifacts
+        run: ls -l dist && cat dist/SHA256SUMS
+
+      - name: Create release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/*.rpm dist/SHA256SUMS \
+            --title "LXTools Rule Editor $GITHUB_REF_NAME" \
+            --notes "Editor for F5 iRules. Install the RPM as an iApps LX (Applications LX) package on BIG-IP. See the README for install steps and SHA256SUMS for checksums."
