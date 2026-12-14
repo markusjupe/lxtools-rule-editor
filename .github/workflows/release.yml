@@ -21,7 +21,7 @@ jobs:
       - name: Build RPM and checksums
         run: |
           docker run --rm -v "$PWD:/work" -w /work rockylinux:8 \
-            bash -c "dnf install -y -q rpm-build && ./build.sh"
+            bash -c "dnf install -y -q --nobest rpm-build && ./build.sh"
           sudo chown -R "$(id -u):$(id -g)" dist
 
       - name: Show artifacts
