@@ -53,6 +53,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/*.rpm dist/SHA256SUMS \
+          gh release create "$GITHUB_REF_NAME" dist/*.rpm dist/SHA256SUMS --repo "$GITHUB_REPOSITORY" \
             --title "LXTools Rule Editor $GITHUB_REF_NAME" \
             --notes "Editor for F5 iRules. Install the RPM as an iApps LX (Applications LX) package on BIG-IP. See the README for install steps and SHA256SUMS for checksums."
