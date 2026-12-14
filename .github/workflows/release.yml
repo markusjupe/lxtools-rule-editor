@@ -26,6 +26,13 @@ jobs:
       - name: Show artifacts
         run: ls -l dist && cat dist/SHA256SUMS
 
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: lxtools-rule-editor-rpm
+          path: dist/
+          if-no-files-found: error
+
       - name: Create release
         if: startsWith(github.ref, 'refs/tags/v')
         env:
