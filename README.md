@@ -21,6 +21,8 @@ A browser-based editor and syntax checker for F5 BIG-IP iRules (Tcl), installed 
 
 ![New UI](docs/screenshots/new-ui.png)
 
+![About dialog](docs/screenshots/about.png)
+
 ## Install
 
 Download the RPM and `SHA256SUMS` from the [latest release](https://github.com/markusjupe/lxtools-rule-editor/releases/latest) and check the checksum:
