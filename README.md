@@ -41,6 +41,16 @@ curl -sk -u <user> -H "Content-Type: application/json" -X POST \
 
 Open **LXTools Rule Editor** in Applications LX.
 
+### Install with the BIG-IP web UI
+
+1. Download `lxtools-rule-editor-1.0.0-1.noarch.rpm` from the [latest release](https://github.com/markusjupe/lxtools-rule-editor/releases/latest) and check it against `SHA256SUMS`.
+2. In the BIG-IP web UI, go to **iApps > Package Management LX**.
+3. Click **Import**, choose the RPM file from your computer, and click **Upload**.
+4. When the package appears, click **Install**. Wait until its status is **READY**.
+5. Go to **iApps > Application Services**, open **Applications LX**, and click **LXTools Rule Editor**. The editor opens in the page.
+
+If the entry does not appear under Applications LX, reload the page after a few seconds. The package's worker registers the entry about five seconds after it starts.
+
 To uninstall, remove the Applications LX entry, then uninstall the package `lxtools-rule-editor-1.0.0-1.noarch`.
 
 ## Notes
