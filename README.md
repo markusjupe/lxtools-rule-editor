@@ -48,7 +48,7 @@ To uninstall, remove the Applications LX entry, then uninstall the package `lxto
 - The editor changes an iRule on the BIG-IP only through **To F5**, after you confirm.
 - The AI assistant request goes from your browser to the endpoint you set. The editor is served over HTTPS from the BIG-IP, so browsers block plain `http://` endpoints. Use an HTTPS endpoint, or run a local copy of `index.html`.
 - Nothing in the editor compiles or runs an iRule.
-- Build from source: `./build.sh` on Linux (needs `rpmbuild`). The release workflow in `.github/workflows/release.yml` builds the RPM the same way.
+- Build from source on the BIG-IP: the RPM is built with the device's own `rpmbuild` (rpm 4.11). `./build.sh` is the same build for a Linux host with `rpmbuild`.
 
 ## Contributing and security
 
